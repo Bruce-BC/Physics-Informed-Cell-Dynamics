@@ -38,7 +38,7 @@ streamlit run app.py
 > *The AI computes the energy barrier and simulates cells transitioning from a 'Disease State' (High Energy) to a 'Healthy State' (Low Energy) under drug treatment.*
 
 ## 📬 Contact
-**Byungcheol Kang** (Team Lead, Bioinformatics)
+**Byungcheol Kang** (Bioinformatician, MicrobiotiX)
 * **Focus:** Single-cell Dynamics, Physics-Informed ML, Digital Twin
 * **Location:** South Korea
 
