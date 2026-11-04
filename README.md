@@ -1,5 +1,3 @@
-# 1. README.md 파일 생성 및 내용 작성 (한 번에 복사해서 붙여넣으세요)
-cat <<EOF > README.md
 # 🧬 Physics-Informed Single-Cell Dynamics Engine
 
 ### "Beyond Data Analysis: Simulating the Physics of Life"
@@ -46,9 +44,3 @@ streamlit run app.py
 
 ---
 *Powered by PyTorch & Neural ODEs*
-EOF
-
-# 2. 깃허브로 발사
-git add README.md
-git commit -m "Add Professional README"
-git push
